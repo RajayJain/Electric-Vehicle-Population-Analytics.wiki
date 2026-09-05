@@ -49,8 +49,8 @@ After refreshing, the BEV KPI should equal **116,807** and the BEV share should 
 
 - Counts represent records in the supplied extract, not nationwide sales.
 - Do not interpret model year as transaction or registration year.
-- The overall electric-range average includes zero values. Read [Data Quality and Validation](Data-Quality-and-Validation.md) before presenting that KPI.
+- The overall electric-range average includes zero values. Read [Data Quality and Validation](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/wiki/Data-Quality-and-Validation) before presenting that KPI.
 
 ---
 
-Next: [Explore the dashboard guide](Tableau-Dashboard-Guide.md). 📈
+Next: [Explore the dashboard guide](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/wiki/Tableau-Dashboard-Guide). 📈
