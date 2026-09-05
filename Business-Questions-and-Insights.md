@@ -4,7 +4,7 @@ The findings below are calculated directly from the supplied CSV. They should be
 
 ## 🧭 Quick links
 
-[Home](Home.md) · [Data Dictionary](Data-Dictionary.md) · [Dashboard Guide](Tableau-Dashboard-Guide.md) · [Validation](Data-Quality-and-Validation.md)
+[[Home|Home]] · [[Data Dictionary|Data Dictionary]] · [[Dashboard Guide|Tableau Dashboard Guide]] · [[Validation|Data Quality and Validation]]
 
 ## ❓ Questions answered
 
@@ -58,4 +58,4 @@ Zero electric range appears in 69,698 records. The 67.88-mile all-record average
 
 ---
 
-Next: [Review data quality and validation](Data-Quality-and-Validation.md). ✅
+Next: [[Review data quality and validation|Data Quality and Validation]]. ✅
