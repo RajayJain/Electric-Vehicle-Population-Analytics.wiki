@@ -4,7 +4,7 @@ This page records the checks performed on the supplied CSV and the safeguards ne
 
 ## 🧭 Quick links
 
-[Home](Home.md) · [Getting Started](Getting-Started.md) · [Data Dictionary](Data-Dictionary.md) · [Dashboard Guide](Tableau-Dashboard-Guide.md)
+[[Home|Home]] · [[Getting Started|Getting Started]] · [[Data Dictionary|Data Dictionary]] · [[Dashboard Guide|Tableau Dashboard Guide]]
 
 ## 🔍 Validation summary
 
@@ -89,4 +89,4 @@ COUNTD(
 
 ---
 
-Return to [Home](Home.md). ⚡
+Return to [[Home|Home]]. ⚡
