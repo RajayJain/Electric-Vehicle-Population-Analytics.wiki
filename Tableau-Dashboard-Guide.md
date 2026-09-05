@@ -4,7 +4,7 @@ This page explains the supplied Tableau workbook, the intended dashboard story, 
 
 ## 🧭 Quick links
 
-[Home](Home.md) · [Getting Started](Getting-Started.md) · [Data Dictionary](Data-Dictionary.md) · [Insights](Business-Questions-and-Insights.md)
+[[Home|Home]] · [[Getting Started|Getting-Started]] · [[Data Dictionary|Data-Dictionary]] · [[Insights|Business Questions and Insights]]
 
 ## 🧩 Workbook components
 
@@ -83,4 +83,4 @@ The BEV calculation in the supplied workbook uses `Battery ELectric Vehicle (BEV
 
 ---
 
-Next: [Read the business insights](Business-Questions-and-Insights.md). 🔎
+Next: [[Read the business insights|Business Questions and Insights]]. 🔎
