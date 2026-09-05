@@ -1,6 +1,11 @@
 # 🚀 Getting Started
 
 This page explains how to open the Tableau project and reproduce the documented results.
+
+## 🧭 Quick links
+
+[[Home|Home]] · [[Getting Started|Getting Started]] · [[Data Dictionary|Data Dictionary]] · [[Dashboard Guide|Tableau Dashboard Guide]]
+
 ## ✅ Prerequisites
 
 - Tableau Desktop with permission to open `.twb` workbooks.
@@ -53,4 +58,4 @@ After refreshing, the BEV KPI should equal **116,807** and the BEV share should 
 
 ---
 
-Next: [Explore the dashboard guide](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/wiki/Tableau-Dashboard-Guide). 📈
+Next: [[Explore the dashboard guide|Tableau Dashboard Guide]]. 📈
