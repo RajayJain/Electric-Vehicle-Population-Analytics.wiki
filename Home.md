@@ -5,16 +5,6 @@
 </p>
 Welcome to the documentation hub for the Electric Vehicle Population Analytics project. This Tableau project explores vehicle population, BEV/PHEV mix, range, CAFV eligibility, leading makes and models, and regional concentration from the supplied EV population extract.
 
-## 🧭 Wiki navigation
-
-| Page | What it covers |
-|---|---|
-| [Getting Started](Getting-Started.md) | Open the workbook, reconnect the CSV, and validate the dashboard. |
-| [Data Dictionary](Data-Dictionary.md) | Field definitions, recommended types, and data grain. |
-| [Tableau Dashboard Guide](Tableau-Dashboard-Guide.md) | Worksheets, KPIs, interactions, and calculation logic. |
-| [Business Questions and Insights](Business-Questions-and-Insights.md) | Answered business questions and the project’s headline findings. |
-| [Data Quality and Validation](Data-Quality-and-Validation.md) | Completeness checks, limitations, zero-value treatment, and the BEV formula fix. |
-
 ## 📌 Project snapshot
 
 | Item | Summary |
