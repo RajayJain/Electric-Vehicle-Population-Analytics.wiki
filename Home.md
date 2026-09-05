@@ -1,8 +1,9 @@
 # ⚡ Electric Vehicle Population Analytics Wiki
 
-![Electric vehicle charging illustration](../assets/EV.jpeg)
-
-Welcome to the documentation hub for the **Electric Vehicle Population Analytics** project. This Tableau project explores vehicle population, BEV/PHEV mix, range, CAFV eligibility, leading makes and models, and regional concentration from the supplied EV population extract.
+<p align="center">
+  <img src="https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/blob/7f0f450c5960f9df0b64056d69fa1baa0e62adc7/assets/EV.jpeg?raw=true" alt="Electric vehicle charging illustration" width="100%" />
+</p>
+Welcome to the documentation hub for the Electric Vehicle Population Analytics project. This Tableau project explores vehicle population, BEV/PHEV mix, range, CAFV eligibility, leading makes and models, and regional concentration from the supplied EV population extract.
 
 ## 🧭 Wiki navigation
 
