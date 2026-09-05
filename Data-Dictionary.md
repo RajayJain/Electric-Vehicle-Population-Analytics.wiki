@@ -4,7 +4,7 @@ This page documents the structure of `Electric_Vehicle_Population_Data.csv` and 
 
 ## 🧭 Quick links
 
-[Home](Home.md) · [Getting Started](Getting-Started.md) · [Dashboard Guide](Tableau-Dashboard-Guide.md) · [Validation](Data-Quality-and-Validation.md)
+[Home](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/wiki) · [Getting Started](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/wiki/Getting-Started) · [Dashboard Guide](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/wiki/Tableau-Dashboard-Guide) · [Validation](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/wiki/Data-Quality-and-Validation)
 
 ## 📐 Data grain and scope
 
@@ -63,4 +63,4 @@ This page documents the structure of `Electric_Vehicle_Population_Data.csv` and 
 
 ---
 
-Next: [Review business questions and insights](Business-Questions-and-Insights.md). 💼
+Next: [Review business questions and insights](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/wiki/Business-Questions-and-Insights). 💼
