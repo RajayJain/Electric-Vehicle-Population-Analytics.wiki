@@ -27,13 +27,13 @@ Welcome to the documentation hub for the Electric Vehicle Population Analytics p
 
 | Asset | Role |
 |---|---|
-| [Project README](../README.md) | Main project overview, results, and asset links. |
-| [Raw CSV](../data/raw/Electric_Vehicle_Population_Data.csv) | Vehicle-level analysis source. |
-| [Tableau workbook](../tableau/Electric_Vehicle.twb) | Dashboard, worksheets, and calculations. |
-| [Presentation brief](<../presentation/Electric Vehicle Presentation.pptx>) | Original KPI and chart requirements. |
+| [Project README](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/blob/7f0f450c5960f9df0b64056d69fa1baa0e62adc7/README.md) | Main project overview, results, and asset links. |
+| [Raw CSV](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/blob/7f0f450c5960f9df0b64056d69fa1baa0e62adc7/assets/Electric_Vehicle_Population_Data.csv) | Vehicle-level analysis source. |
+| [Tableau workbook](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/blob/7f0f450c5960f9df0b64056d69fa1baa0e62adc7/assets/Electric_Vehicle.twb) | Dashboard, worksheets, and calculations. |
+| [Presentation brief](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/blob/7f0f450c5960f9df0b64056d69fa1baa0e62adc7/assets/Electric%20Vehicle%20Presentation.pptx) | Original KPI and chart requirements. |
 
 > ⚠️ **Scope reminder:** Interpret this as a predominantly Washington-focused vehicle-population extract, not as national EV sales data. A model year is not necessarily the year in which a vehicle was sold or registered.
 
 ---
 
-Start with [Getting Started](Getting-Started.md) to open and validate the dashboard. 🚀
+Start with [Getting Started](https://github.com/RajayJain/Electric-Vehicle-Population-Analytics/wiki/Getting-Started) to open and validate the dashboard. 🚀
